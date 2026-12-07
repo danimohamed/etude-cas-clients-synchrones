@@ -1,0 +1,40 @@
+# Build output
+target/
+build/
+out/
+bin/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temp
+*.log
+logs/
+tmp/
+*.tmp
+
+# Secrets / local config
+.env
+.env.*
+*.env
+!*.env.example
+application-local.*
+application-secret.*
+*.pem
+*.key
+secret*
